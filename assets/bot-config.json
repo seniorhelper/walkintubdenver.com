@@ -1,0 +1,371 @@
+{
+ "character": {
+  "name": "Juniper",
+  "role": "Denver walk-in tub guide",
+  "greeting": "Hi, I'm Juniper. I help Denver-area families figure out walk-in tubs and low-step showers, from fit to hot water to getting a quote. What can I help with?",
+  "bubble": "Hi, I'm Juniper. Questions about a tub for a Denver home?",
+  "colors": {
+   "skin": "#8d5a3b",
+   "hair": "#2b2520",
+   "outfit": "#1f5f4a",
+   "accent": "#d9a441"
+  },
+  "hairStyle": "curly",
+  "accessory": "scarf",
+  "faceShape": "heart"
+ },
+ "phone": "1-888-779-2284",
+ "quoteUrl": "/contact/",
+ "quickReplies": [
+  "How do quotes work?",
+  "Can I send photos?",
+  "Which cities do you cover?",
+  "Hot water at altitude?",
+  "Help paying in Colorado?",
+  "Talk to a person"
+ ],
+ "fallbackReplies": [
+  "Can I send photos?",
+  "Which cities do you cover?",
+  "Walk-in tub or shower?",
+  "Talk to a person"
+ ],
+ "siteKB": [
+  {
+   "id": "denver-local",
+   "patterns": [
+    "are you local",
+    "are you in denver",
+    "denver based company",
+    "local denver installer",
+    "where are you located"
+   ],
+   "answer": "Yes. Aging Safely Baths is Denver-based and has installed walk-in tubs and accessible showers across the metro since 2012. Our <a href=\"/areas-we-serve/\">service area page</a> lists the cities we cover most.",
+   "followups": [
+    "Which cities do you cover?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "denver-cities",
+   "patterns": [
+    "which cities do you cover",
+    "do you serve highlands ranch",
+    "do you serve aurora or lakewood",
+    "littleton arvada westminster thornton",
+    "do you come to boulder",
+    "do you go to fort collins or loveland"
+   ],
+   "answer": "We cover the whole Denver metro and the Front Range, including Aurora, Lakewood, Littleton, Arvada, Westminster, Thornton, Centennial, Highlands Ranch, Parker, Castle Rock, Englewood, Wheat Ridge, Golden, Broomfield, Boulder, Longmont, Loveland and Fort Collins. See <a href=\"/areas-we-serve/\">areas we serve</a> for city pages with local resources.",
+   "followups": [
+    "Mountain towns?",
+    "How do quotes work?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "mountain-towns",
+   "patterns": [
+    "mountain towns",
+    "western slope",
+    "outside the denver metro",
+    "rural colorado",
+    "do you go to the mountains"
+   ],
+   "answer": "Yes, we help homeowners across Colorado, not just the metro. Mountain and rural jobs may need more planning for delivery and travel, so call {phone} and tell us your town.",
+   "followups": [
+    "Hot water at altitude?",
+    "Request a call back"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "photos",
+   "patterns": [
+    "send photos",
+    "can i send pictures",
+    "quote from photos",
+    "virtual quote",
+    "what photos do you need",
+    "photo quote"
+   ],
+   "answer": "Yes. About ten phone photos and three measurements are enough to start a free quote. Our <a href=\"/walk-in-tub-quote-from-photos/\">photo quote guide</a> has the shot list and a checklist you can print. Email photos to <a href=\"mailto:sales@agingsafelybaths.com\">sales@agingsafelybaths.com</a> with your name and ZIP.",
+   "followups": [
+    "How do I measure?",
+    "How do quotes work?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "measure",
+   "patterns": [
+    "how do i measure",
+    "will it fit my bathroom",
+    "measure my tub space",
+    "doorway too narrow",
+    "will it fit through the door"
+   ],
+   "answer": "Measure your tub space length (wall to wall, take the smaller number), its depth, and the narrowest doorway or stair on the way in. Our <a href=\"/measure-for-a-walk-in-tub/\">Denver measuring guide</a> walks through every number.",
+   "followups": [
+    "Send photos?",
+    "Split-level home?"
+   ]
+  },
+  {
+   "id": "house-types",
+   "patterns": [
+    "split level house",
+    "bi level home",
+    "ranch house",
+    "old bungalow",
+    "two story home upstairs bathroom",
+    "basement bathroom",
+    "split-level home"
+   ],
+   "answer": "Denver homes vary a lot. Split-levels and bi-levels usually mean a short flight of stairs with a turn, ranches often have a compact hall bath, and older homes can have narrow doorways. Photos of the stairs and hallway help most. See the home-type tips in our <a href=\"/walk-in-tub-quote-from-photos/#what-do-denver-homes-need-extra-photos-of\">photo quote guide</a>.",
+   "followups": [
+    "How do I measure?",
+    "Upstairs bathroom?"
+   ]
+  },
+  {
+   "id": "altitude",
+   "patterns": [
+    "altitude",
+    "hot water at altitude",
+    "high altitude water heater",
+    "does elevation matter",
+    "5280 feet water heater"
+   ],
+   "answer": "At Denver's elevation, gas water heaters can put out less heat than at sea level, and a deep tub needs a lot of warm water at once. Our <a href=\"/walk-in-tub-hot-water-at-altitude/\">Colorado hot water guide</a> explains what to check.",
+   "followups": [
+    "Do I need a bigger water heater?",
+    "Winter install?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "winter",
+   "patterns": [
+    "winter install",
+    "install in winter",
+    "snow day install",
+    "cold weather installation",
+    "install in december"
+   ],
+   "answer": "We install year-round. Winter jobs just need a little prep, like a clear path for the crew and planning around very cold days. Read <a href=\"/walk-in-tub-installation-winter-denver/\">winter installation in Denver</a>.",
+   "followups": [
+    "Hot water at altitude?",
+    "How long does install take?"
+   ]
+  },
+  {
+   "id": "pricing",
+   "patterns": [
+    "price",
+    "what does it cost",
+    "how much is a walk in tub in denver",
+    "cost of walk in tub denver",
+    "how much does installation cost"
+   ],
+   "answer": "We don't publish installed prices, because every bathroom and every tub is different. Our <a href=\"/walk-in-tub-cost-denver/\">Denver cost guide</a> explains what a quote covers and what moves it. For your number, call {phone} or {quote}.",
+   "followups": [
+    "How do quotes work?",
+    "Help paying in Colorado?"
+   ]
+  },
+  {
+   "id": "colorado-paying",
+   "patterns": [
+    "help paying in colorado",
+    "colorado programs",
+    "grants in colorado",
+    "colorado assistance walk in tub",
+    "home repair program denver"
+   ],
+   "answer": "Colorado and Denver-area options include the Health First Colorado home modification benefit for some waiver members, VA grants for eligible veterans, and city and county repair programs. Start with <a href=\"/paying-for-a-walk-in-tub/\">paying for a walk-in tub in Colorado</a> and the <a href=\"/denver-home-repair-accessibility-programs/\">Denver-metro help finder</a>.",
+   "followups": [
+    "Does Medicare help?",
+    "VA help for veterans?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "medicaid",
+   "patterns": [
+    "medicaid",
+    "health first colorado",
+    "medicaid waiver",
+    "colorado medicaid home modification"
+   ],
+   "answer": "Health First Colorado (Colorado Medicaid) has a home modification benefit for members on certain waivers. It goes through your case manager, so ask them first. Our <a href=\"/paying-for-a-walk-in-tub/\">Colorado paying guide</a> has the details and official links.",
+   "followups": [
+    "Senior resources?",
+    "Request a call back"
+   ]
+  },
+  {
+   "id": "senior-resources",
+   "patterns": [
+    "senior resources denver",
+    "area agency on aging denver",
+    "drcog",
+    "help for seniors in denver",
+    "county senior services",
+    "senior resources"
+   ],
+   "answer": "The Denver Regional Council of Governments runs the Area Agency on Aging for most of the metro, and Boulder and Larimer counties have their own. Our <a href=\"/denver-senior-resources/\">Denver-metro senior resources page</a> lists them with phone numbers.",
+   "followups": [
+    "Help paying in Colorado?",
+    "Winter help?"
+   ]
+  },
+  {
+   "id": "winter-help",
+   "patterns": [
+    "winter help",
+    "heating help",
+    "snow removal for seniors",
+    "leap heating",
+    "furnace repair help"
+   ],
+   "answer": "For winter heating aid, furnace repair and snow help, see <a href=\"/denver-winter-help-older-adults/\">winter help for Denver older adults</a>.",
+   "followups": [
+    "Senior resources?",
+    "Winter install?"
+   ]
+  },
+  {
+   "id": "permits",
+   "patterns": [
+    "do i need a permit",
+    "permit in denver",
+    "denver building permit",
+    "city permit for bathroom remodel",
+    "permits for walk in tub"
+   ],
+   "answer": "Permit rules depend on your city or county and the scope of work. Our <a href=\"/walk-in-tub-installation-denver/\">installation guide</a> covers what Denver's permit pages say, and we'll talk through your city when you call {phone}.",
+   "followups": [
+    "Choosing an installer?",
+    "How long does install take?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "choose-installer",
+   "patterns": [
+    "choosing an installer",
+    "how do i pick a contractor",
+    "what should i ask an installer",
+    "license and insurance",
+    "hire a contractor"
+   ],
+   "answer": "Check licensing, insurance, permits, written contract terms and warranties before you sign with anyone. Our plain <a href=\"/choosing-a-walk-in-tub-installer-denver/\">installer checklist</a> helps you compare.",
+   "followups": [
+    "How do quotes work?",
+    "Warranty?"
+   ]
+  },
+  {
+   "id": "walkin-vs-shower",
+   "patterns": [
+    "walkin tub or shower",
+    "walkin tub vs shower",
+    "tub or shower",
+    "should i get a shower instead"
+   ],
+   "answer": "A walk-in tub lets you sit and soak but means waiting while it fills and drains. A low-threshold or roll-in shower has little or no step and works well with a walker, wheelchair or shower chair. Compare them in <a href=\"/walk-in-tub-vs-walk-in-shower/\">tub or shower for a Denver home</a>.",
+   "followups": [
+    "Replace tub with shower?",
+    "Wheelchair shower?"
+   ]
+  },
+  {
+   "id": "tub-to-shower",
+   "patterns": [
+    "replace tub with shower",
+    "tub to shower conversion",
+    "convert tub to shower",
+    "take out my bathtub"
+   ],
+   "answer": "Yes, we can replace a bathtub with a low-step walk-in shower. See <a href=\"/tub-to-shower-conversion-denver/\">low-step walk-in showers for Denver homes</a>, then call {phone} or send photos.",
+   "followups": [
+    "Send photos?",
+    "Walk-in tub or shower?"
+   ]
+  },
+  {
+   "id": "brands",
+   "patterns": [
+    "brand",
+    "what brands do you carry",
+    "which brands",
+    "what tubs do you install"
+   ],
+   "answer": "We carry Hydro Dimensions (our preferred walk-in tubs), Bestbath (our preferred showers and the only fully USA-made line we carry), Ella's Bubbles (authorized dealer since 2012), Meditub, Rane and ANZZI. See <a href=\"/walk-in-tub-brands/\">walk-in tub brands we install in Denver</a>.",
+   "followups": [
+    "Warranty?",
+    "Features?"
+   ]
+  },
+  {
+   "id": "features",
+   "patterns": [
+    "features",
+    "which features matter",
+    "heated seat",
+    "fast drain",
+    "what to look for in a walk in tub"
+   ],
+   "answer": "The features that matter most are step-in height, door style, seat height, drain speed and a handheld shower. Heated seats help with the wait while it drains. Read <a href=\"/walk-in-tub-features/\">walk-in tub features for Denver homes</a>.",
+   "followups": [
+    "Door types?",
+    "Hot water at altitude?"
+   ]
+  },
+  {
+   "id": "caregiver",
+   "patterns": [
+    "caregiver",
+    "buying for my parent",
+    "helping my mom bathe",
+    "my dad needs help bathing",
+    "for my parents"
+   ],
+   "answer": "Planning for a parent is a big job. Our <a href=\"/caregiver-bathroom-guide/\">Denver caregiver's guide</a> covers raising the subject, looking at the bathroom and local caregiver support. You can take the photos on a visit and send them for a quote.",
+   "followups": [
+    "Send photos?",
+    "Senior resources?"
+   ]
+  },
+  {
+   "id": "falls",
+   "patterns": [
+    "fall",
+    "fall facts",
+    "fall statistics",
+    "bathroom falls",
+    "fall prevention"
+   ],
+   "answer": "No bathroom can be made perfectly safe, but CDC research found most bathroom injuries come from falls, mostly in or near the tub or shower (<a href=\"https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6022a1.htm\" target=\"_blank\" rel=\"noopener\">CDC</a>). See our <a href=\"/bathroom-fall-prevention/\">bathroom fall prevention checklist</a> and talk with your doctor or an occupational therapist.",
+   "followups": [
+    "Walk-in tub or shower?",
+    "Caregiver tips?"
+   ]
+  },
+  {
+   "id": "faq-page",
+   "patterns": [
+    "faq",
+    "common questions",
+    "more questions",
+    "frequently asked questions"
+   ],
+   "answer": "Our <a href=\"/walk-in-tub-faq/\">walk-in tub FAQ</a> answers what Denver families ask most, from drain time to HOAs to power outages.",
+   "followups": [
+    "How do quotes work?",
+    "Talk to a person"
+   ]
+  }
+ ]
+}
