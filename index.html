@@ -63,9 +63,9 @@
   <!-- ============================================================
        FONTS
   ============================================================ -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fonts.css">
 
   
   
@@ -738,6 +738,27 @@
 .helpband{padding:26px 0;background:#f8fafc;border-bottom:1px solid #e2e8f0}.helpband .hero-card{box-shadow:none}
 .hero-section{padding:2.2rem 0 2.4rem}.hero-pills .pill{border:0;background:none;padding:.2rem .5rem .2rem 0}
 @media(max-width:760px){.hero-eyebrow{display:none}.hero-section{padding:1.2rem 0 1.8rem}.hero-inner h1{font-size:2rem;margin-bottom:.6rem}.hero-btns{margin:.8rem 0}.hero-btns .btn{flex:1 1 100%;justify-content:center;text-align:center}.topbar{font-size:.9rem}}
+.ds-hero{padding:1.6rem 0 2rem}.ds-hero::before{display:none}
+.ds-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.ds-hero h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(1.75rem,3.9vw,3rem);line-height:1.12;font-weight:900;color:#0f172a;margin:0 0 .6rem}.ds-hero h1 em{font-style:normal;color:#0369a1}
+.ds-line{font-size:1.1rem;color:#334155;margin:0}
+.ds-tool{background:#fff;border:1px solid #cbd5e1;border-radius:16px;padding:12px;box-shadow:0 12px 30px rgba(15,23,42,.1);position:relative}
+.ds-tool input{position:absolute;opacity:0;width:1px;height:1px}
+.ds-switch{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#e2e8f0;border-radius:12px;padding:5px;margin-bottom:8px}
+.ds-switch label{text-transform:none;letter-spacing:0;font-size:1rem;margin:0;min-height:46px;display:flex;align-items:center;justify-content:center;border-radius:9px;font-weight:800;color:#1e293b;cursor:pointer}
+#ds-in:checked~.ds-switch label[for=ds-in],#ds-out:checked~.ds-switch label[for=ds-out]{background:#075985;color:#fff}
+#ds-in:focus-visible~.ds-switch label[for=ds-in],#ds-out:focus-visible~.ds-switch label[for=ds-out]{outline:3px solid #b45309;outline-offset:2px}
+.ds-tool svg{display:block;width:100%;height:auto;max-height:340px}
+.ds-leaf{transform-origin:122px 136px;transform-box:view-box;transform:rotate(-66deg);transition:transform .9s ease}
+.ds-keep{opacity:0;transition:opacity .6s}.ds-free{transition:opacity .6s}
+#ds-out:checked~svg .ds-leaf{transform:rotate(66deg)}#ds-out:checked~svg .ds-keep{opacity:1}#ds-out:checked~svg .ds-free{opacity:0}
+.ds-note{font-size:.98rem;line-height:1.5;color:#1e293b;margin:8px 4px 0}.ds-note-out,#ds-out:checked~.ds-note-in{display:none}#ds-out:checked~.ds-note-out{display:block}
+.ds-cap{font-size:.85rem;color:#475569;margin:6px 4px 0}.ds-cap a{color:#075985;text-decoration:underline}
+.ds-after{padding:1.6rem 0}.ds-moved{font-size:1.1rem;color:#334155;margin:0 0 .6rem}.ds-after .hc2{margin-top:1rem;background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:18px}
+.ds-after .hc2 h3{color:#0b1220}
+@media(min-width:761px){.ds-after .hc2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.ds-after .hc2 .big{grid-column:1/-1;margin:0}.ds-after .hc2-o+.hc2-o{margin-top:0}}
+@media(max-width:760px){.ds-grid{grid-template-columns:minmax(0,1fr);gap:1rem}.ds-hero{padding:.9rem 0 1.4rem}.ds-hero .hero-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:.7rem 0 0}.ds-hero .hero-btns .btn{justify-content:center;text-align:center;padding:.8rem .4rem;font-size:.95rem;border-radius:12px}.ds-line{font-size:1rem}}
+@media(prefers-reduced-motion:reduce){.ds-leaf,.ds-keep,.ds-free{transition:none}}
 .kicker{color:#0369a1!important}.helpband a:not(.btn){color:#075985;text-decoration:underline}
 </style>
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -827,35 +848,49 @@
      HERO
 ============================================================ -->
 <main id="main">
-<section class="hero-section" id="home">
-  <div class="wrap">
-    <div class="hero-inner">
-      <div>
-        <div class="hero-eyebrow">✦ White Glove Guidance • Denver &amp; All of Colorado</div>
-        <h1>Walk In Tub <em>Denver</em>: Step In, Sit Down, Soak</h1>
-        <p class="hero-p">Low-step tubs for Denver-area homes, usually installed in one day by our Denver-based team.</p>
-
-        <div class="hero-btns">
-          <a class="btn lg green" href="#quote">Get a Fast Quote</a>
-          <a class="btn lg dark" href="tel:+18887792284">Call 1-888-779-2284</a>
-        </div>
-
-        <div class="hero-pills">
-          <span class="pill"><span class="dot"></span> Free guidance first</span>
-          <span class="pill"><span class="dot"></span> 1-day install in most homes</span>
-          <span class="pill"><span class="dot"></span> DIY drop-ship available</span>
-          <span class="pill"><span class="dot"></span> Denver-focused support</span>
-        </div>
+<section class="hero-section ds-hero" id="home">
+  <div class="wrap ds-grid">
+    <div class="ds-copy">
+      <h1>Walk In Tub <em>Denver</em>: which way should the door swing?</h1>
+      <p class="ds-line">Flip the switch and see the floor each door needs.</p>
+      <div class="hero-btns">
+        <a class="btn lg green" href="#quote">Get a Fast Quote</a>
+        <a class="btn lg dark" href="tel:+18887792284" aria-label="Call 1-888-779-2284">Call 888-779-2284</a>
       </div>
-
-      <aside class="hero-card hc2" aria-labelledby="tp2-h">
+    </div>
+    <div class="ds-tool" role="group" aria-label="Compare an inward and an outward walk-in tub door">
+      <input type="radio" name="ds-door" id="ds-in" checked>
+      <input type="radio" name="ds-door" id="ds-out">
+      <div class="ds-switch"><label for="ds-in">Inward door</label><label for="ds-out">Outward door</label></div>
+      <svg viewBox="0 0 360 250" role="img" aria-labelledby="ds-svg-t"><title id="ds-svg-t">Illustration: a bathroom seen from above, with a walk-in tub along one wall. An inward door swings into the tub. An outward door swings across the bathroom floor.</title>
+        <rect x="6" y="6" width="348" height="238" rx="4" fill="#fff" stroke="#0f172a" stroke-width="5"/>
+        <rect x="14" y="14" width="226" height="122" rx="14" fill="#e0f2fe" stroke="#0369a1" stroke-width="3"/>
+        <rect x="24" y="24" width="66" height="102" rx="12" fill="#bae6fd" stroke="#0369a1" stroke-width="2"/>
+        <text x="57" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Seat</text>
+        <circle cx="220" cy="75" r="7" fill="#0369a1"/>
+        <path d="M122 136H202" stroke="#e0f2fe" stroke-width="7"/>
+        <g class="ds-keep"><path d="M122 136H202A80 80 0 0 1 154.5 209Z" fill="#fde68a" stroke="#b45309" stroke-width="2" stroke-dasharray="6 5"/><text x="178" y="232" text-anchor="middle" font-size="13" font-weight="700" fill="#7c2d12">Keep this floor clear</text></g>
+        <g class="ds-free"><text x="128" y="192" text-anchor="middle" font-size="14" font-weight="700" fill="#166534">Floor stays open</text></g>
+        <g class="ds-leaf"><rect x="122" y="132" width="80" height="8" rx="3" fill="#0f172a"/></g>
+        <circle cx="122" cy="136" r="6" fill="#0369a1"/>
+        <g fill="#f1f5f9" stroke="#64748b" stroke-width="2"><rect x="322" y="160" width="24" height="52" rx="4"/><ellipse cx="300" cy="186" rx="25" ry="19"/></g>
+        <text x="300" y="232" text-anchor="middle" font-size="12" fill="#334155">Toilet</text>
+      </svg>
+      <p class="ds-note ds-note-in"><strong>Inward:</strong> saves bathroom floor space, so it often suits compact hall baths. The bather steps around it as it opens.</p>
+      <p class="ds-note ds-note-out"><strong>Outward:</strong> used on wheelchair-transfer tubs and gives walker users a wider way in. It needs clear floor to swing.</p>
+      <p class="ds-cap">Illustration, not to scale. <a href="/measure-for-a-walk-in-tub/">Check your own room</a>.</p>
+    </div>
+  </div>
+</section>
+<section class="ds-after" aria-labelledby="tp2-h"><div class="wrap">
+  <p class="ds-moved">Step in, sit down, soak. Low-step tubs for Denver-area homes, usually installed in one day by our Denver-based team.</p>
+  <div class="hero-pills"><span class="pill"><span class="dot"></span> Free guidance first</span><span class="pill"><span class="dot"></span> 1-day install in most homes</span><span class="pill"><span class="dot"></span> DIY drop-ship available</span><span class="pill"><span class="dot"></span> Denver-focused support</span></div>
+  <aside class="hero-card hc2" aria-labelledby="tp2-h">
         <h2 class="big" id="tp2-h">Drop-shipped to your contractor, or installed by us</h2>
         <div class="hc2-o"><h3>Supply only (drop-ship)</h3><p>We ship the tub to your Colorado address and your contractor installs it. You pay for the tub and freight, and we answer your installer&rsquo;s questions by phone.</p><a class="hc2-b hc2-l" href="https://walkintubs4less.com/prices/">View tub-only prices</a><a class="hc2-t" href="/supply-only-walk-in-tub-denver/">Who can install it in Denver?</a></div>
         <div class="hc2-o"><h3>White-glove installation</h3><p>Our installers remove the old tub and fit the new one, in one day in most homes. Full installs in Denver are often $15,000 and up; every home is different, so yours is priced in writing.</p><a class="hc2-b" href="#quote">Request my installed quote</a></div>
       </aside>
-    </div>
-  </div>
-</section>
+</div></section>
 <section class="helpband" aria-label="Help choosing a tub"><div class="wrap"><div class="hero-card">
         <div class="kicker">Help choosing</div>
         <p class="big">We help you choose the right walk-in tub the first time.</p>
@@ -1154,7 +1189,7 @@
           </p>
           <p style="color:var(--muted); font-size:0.9rem; margin:0;">
             If you're also comparing a walk in tub against a
-            <a href="https://www.agingsafelybaths.com/handicap-showers/" target="_blank" rel="noopener"><strong>roll-in shower or accessible shower</strong></a>,
+            <a href="https://www.agingsafelybaths.com/handicap-showers/" target="_blank" rel="noopener nofollow"><strong>roll-in shower or accessible shower</strong></a>,
             we can help with that comparison too. Many Denver homeowners benefit from exploring both options
             before making a final decision.
           </p>
@@ -1334,7 +1369,7 @@
             <div class="disclaimer">By submitting, you agree we may contact you about walk in tub options. We do not sell your information.</div>
           </div>
           <div id="formStatus" aria-live="polite" role="status"></div>
-        <p class="form-consent" style="font-size:14px;line-height:1.4;margin:.6em 0 0">By sending this form, you agree to our <a href="/privacy/">Privacy Policy</a> and that a person from Aging Safely Baths may call or email you about your request. Consent is not a condition of purchase.</p></form><p class="bath-disclaimer" style="font-size:.85rem;line-height:1.45;margin:.75rem 0 0">Not medical advice. Talk with your doctor or an occupational therapist about your needs. No bathtub or shower is perfectly safe, and for some people a caregiver's help is the best option. We help you compare options so you can make an informed decision.</p>
+        <p class="form-consent" style="font-size:14px;line-height:1.4;margin:.6em 0 0">By sending this form, you agree to our <a href="/privacy/">Privacy Policy</a> and that a person from Aging Safely Baths may call or email you about your request. Consent is not a condition of purchase. Message and data rates may apply. Reply STOP to end texts.</p></form><p class="bath-disclaimer" style="font-size:.85rem;line-height:1.45;margin:.75rem 0 0">Not medical advice. Talk with your doctor or an occupational therapist about your needs. No bathtub or shower is perfectly safe, and for some people a caregiver's help is the best option. We help you compare options so you can make an informed decision.</p>
         <div class="bbb-qbox"><a class="bbb-seal bbb-q" href="https://www.bbb.org/us/co/denver/profile/walk-in-tubs/aging-safely-walk-in-tubs-1296-90145069/#sealclick" target="_blank" rel="nofollow noopener" aria-label="BBB Accredited Business: Aging Safely Walk in Tubs"><img src="https://seal-alaskaoregonwesternwashington.bbb.org/seals/blue-seal-200-65-bbb-90145069.png" width="200" height="65" alt="Aging Safely Walk in Tubs BBB Business Review" loading="lazy" decoding="async"></a><p><strong>Look us up first.</strong> Aging Safely Baths is a BBB Accredited Business. Tap the seal to read our profile. Your written quote is free, and you can take all the time you need.</p></div>
       </div>
     </div>
@@ -1554,7 +1589,7 @@
     <span class="agency-sep">·</span>
     <span>Colorado's results-driven SEO agency</span>
   </div>
-<p class="liability-note" style="max-width:1100px;margin:14px auto 0;padding:0 16px;font-size:13px;line-height:1.55;opacity:.85">A walk-in tub can help reduce the risk of slips, but no bathtub or shower is perfectly safe. For some Denver seniors, a caregiver who assists is the best option. We help you weigh the choices so the decision is yours.</p><p class="liability-note" style="max-width:1100px;margin:14px auto 0;padding:0 16px;font-size:13px;line-height:1.55;opacity:.85">Not medical advice. Talk with your doctor or an occupational therapist about your needs. No bathing product removes all risk.</p></footer>
+<p class="liability-note" style="max-width:1100px;margin:14px auto 0;padding:0 16px;font-size:13px;line-height:1.55;opacity:.85">A walk-in tub can help reduce the risk of slips, but no bathtub or shower is perfectly safe. For some Denver seniors, a caregiver who assists is the best option. We help you weigh the choices so the decision is yours.</p><p class="liability-note" style="max-width:1100px;margin:14px auto 0;padding:0 16px;font-size:13px;line-height:1.55;opacity:.85">Not medical advice. Talk with your doctor or an occupational therapist about your needs. No bathing product eliminates fall risk.</p></footer>
 
 <div class="callbar" role="region" aria-label="Quick contact"><a class="cb-call" href="tel:18887792284"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call now</a><a class="cb-quote" href="#quote">Free quote</a></div>
 
